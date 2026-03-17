@@ -1,0 +1,105 @@
+===============================================
+ABOUT ME PAGE - CODE EXPLANATION
+===============================================
+
+=== HTML (index.html) ===
+
+STRUCTURE:
+- data-text: Custom attribute storing text for glitch effect duplication
+- data-target: Stores target numbers for animated counters
+- data-progress: Stores percentage values for skill progress bars
+- data-skill: Identifier for each skill card
+
+SECTIONS:
+1. Hero section with glitch title and typewriter effect
+2. About section with stats counter
+3. Skills section with progress bars
+4. Contact form with input validation
+
+===============================================
+
+=== CSS (style.css) ===
+
+CSS VARIABLES (:root):
+- --primary, --secondary, --accent: Color scheme
+- Reusable throughout the stylesheet
+
+KEY PROPERTIES:
+
+CUSTOM CURSOR:
+- position: fixed - Stays in viewport
+- pointer-events: none - Doesn't block clicks
+- mix-blend-mode: difference - Inverts colors underneath
+
+NAVBAR:
+- backdrop-filter: blur(10px) - Blurs background behind navbar
+- position: fixed - Stays at top while scrolling
+
+GLITCH EFFECT:
+- ::before and ::after - Creates duplicate text layers
+- clip: rect() - Crops portions of duplicates
+- text-shadow - Adds colored shadows
+- Animations shift clip regions randomly
+
+GRADIENTS:
+- linear-gradient() - Smooth color transitions
+- -webkit-background-clip: text - Applies gradient to text
+- -webkit-text-fill-color: transparent - Makes text show gradient
+
+GRID LAYOUTS:
+- display: grid - Creates responsive layouts
+- repeat(auto-fit, minmax(250px, 1fr)) - Auto-responsive columns
+- gap - Spacing between grid items
+
+ANIMATIONS:
+- @keyframes - Defines animation sequences
+- transform: translateY() - Moves elements vertically
+- transition - Smooth property changes
+
+FORM CURSOR:
+- caret-color - Colors the text cursor
+- blink-caret animation - Makes cursor blink smoothly
+
+===============================================
+
+=== JavaScript (script.js) ===
+
+CUSTOM CURSOR:
+- Tracks mousemove events
+- Updates cursor position with clientX/clientY
+
+TYPEWRITER EFFECT:
+- substring() - Extracts portions of text
+- Toggles between typing and deleting
+- setTimeout() - Controls typing speed
+
+PARTICLE ANIMATION:
+- Creates 50 particle divs dynamically
+- Math.random() - Randomizes positions
+- animationDelay - Staggers animations
+
+SMOOTH SCROLL:
+- querySelectorAll('a[href^="#"]') - Selects anchor links
+- scrollIntoView({ behavior: 'smooth' }) - Smooth scrolling
+
+INTERSECTION OBSERVER:
+- Detects when sections enter viewport
+- threshold: 0.3 - Triggers at 30% visibility
+- rootMargin - Adjusts trigger point
+- Animates sections on scroll
+
+STATS COUNTER:
+- setInterval() - Increments numbers repeatedly
+- clearInterval() - Stops when target reached
+- Math.floor() - Rounds to whole numbers
+
+SKILL BARS:
+- Reads data-progress attribute
+- Sets width to animate bars
+
+EVENT LISTENERS:
+- Form submission prevention
+- Hover effects on skill cards
+- CTA button scrolling
+
+===============================================

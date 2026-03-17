@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Explanation - About Me Page</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #1a1a2e; color: #eee; padding: 2rem; line-height: 1.6; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        h1 { text-align: center; font-size: 2.5rem; margin-bottom: 2rem; background: linear-gradient(45deg, #6366f1, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .section { background: #16213e; border-radius: 15px; padding: 2rem; margin-bottom: 2rem; border-left: 5px solid #6366f1; }
+        .section-title { color: #6366f1; font-size: 1.8rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem; }
+        .icon { font-size: 2rem; }
+        .category { background: #0f3460; padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; }
+        .category-title { color: #ec4899; font-size: 1.3rem; margin-bottom: 1rem; font-weight: bold; }
+        .item { background: #1a1a2e; padding: 1rem; border-radius: 8px; margin-bottom: 0.8rem; border-left: 3px solid #8b5cf6; }
+        .property { color: #ffd700; font-weight: bold; font-family: 'Courier New', monospace; }
+        .description { color: #b8b8b8; margin-top: 0.3rem; }
+        .highlight { color: #4ade80; font-weight: bold; }
+        ul { list-style: none; padding-left: 1rem; }
+        li::before { content: "▹ "; color: #6366f1; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 About Me Page - Code Explanation</h1>
+
+        <div class="section">
+            <div class="section-title"><span class="icon">📄</span> HTML Structure</div>
+            
+            <div class="category">
+                <div class="category-title">Custom Attributes</div>
+                <div class="item">
+                    <div class="property">data-text</div>
+                    <div class="description">Stores text for glitch effect duplication</div>
+                </div>
+                <div class="item">
+                    <div class="property">data-target</div>
+                    <div class="description">Target numbers for animated counters</div>
+                </div>
+                <div class="item">
+                    <div class="property">data-progress</div>
+                    <div class="description">Percentage values for skill progress bars</div>
+                </div>
+                <div class="item">
+                    <div class="property">data-skill</div>
+                    <div class="description">Identifier for each skill card</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Page Sections</div>
+                <ul>
+                    <li>Hero section with glitch title and typewriter effect</li>
+                    <li>About section with animated stats counter</li>
+                    <li>Skills section with progress bars</li>
+                    <li>Contact form with validation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title"><span class="icon">🎨</span> CSS Styling</div>
+            
+            <div class="category">
+                <div class="category-title">CSS Variables</div>
+                <div class="item">
+                    <div class="property">:root</div>
+                    <div class="description">Defines <span class="highlight">--primary, --secondary, --accent</span> colors for reusability</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Custom Cursor</div>
+                <div class="item">
+                    <div class="property">position: fixed</div>
+                    <div class="description">Keeps cursor in viewport while scrolling</div>
+                </div>
+                <div class="item">
+                    <div class="property">pointer-events: none</div>
+                    <div class="description">Allows clicks to pass through cursor element</div>
+                </div>
+                <div class="item">
+                    <div class="property">mix-blend-mode: difference</div>
+                    <div class="description">Inverts colors underneath for visibility</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Navbar Effects</div>
+                <div class="item">
+                    <div class="property">backdrop-filter: blur(10px)</div>
+                    <div class="description">Creates frosted glass effect behind navbar</div>
+                </div>
+                <div class="item">
+                    <div class="property">position: fixed</div>
+                    <div class="description">Navbar stays at top during scroll</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Glitch Effect</div>
+                <div class="item">
+                    <div class="property">::before and ::after</div>
+                    <div class="description">Creates duplicate text layers for glitch</div>
+                </div>
+                <div class="item">
+                    <div class="property">clip: rect()</div>
+                    <div class="description">Crops portions of duplicate layers</div>
+                </div>
+                <div class="item">
+                    <div class="property">text-shadow</div>
+                    <div class="description">Adds colored shadows for RGB split effect</div>
+                </div>
+                <div class="item">
+                    <div class="property">@keyframes</div>
+                    <div class="description">Animates clip regions randomly</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Gradient Text</div>
+                <div class="item">
+                    <div class="property">linear-gradient()</div>
+                    <div class="description">Creates smooth color transitions</div>
+                </div>
+                <div class="item">
+                    <div class="property">-webkit-background-clip: text</div>
+                    <div class="description">Applies gradient to text only</div>
+                </div>
+                <div class="item">
+                    <div class="property">-webkit-text-fill-color: transparent</div>
+                    <div class="description">Makes text transparent to show gradient</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Grid Layouts</div>
+                <div class="item">
+                    <div class="property">display: grid</div>
+                    <div class="description">Creates responsive grid layouts</div>
+                </div>
+                <div class="item">
+                    <div class="property">repeat(auto-fit, minmax(250px, 1fr))</div>
+                    <div class="description">Auto-responsive columns that adjust to screen size</div>
+                </div>
+                <div class="item">
+                    <div class="property">gap</div>
+                    <div class="description">Spacing between grid items</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Animations</div>
+                <div class="item">
+                    <div class="property">@keyframes</div>
+                    <div class="description">Defines animation sequences</div>
+                </div>
+                <div class="item">
+                    <div class="property">transform: translateY()</div>
+                    <div class="description">Moves elements vertically</div>
+                </div>
+                <div class="item">
+                    <div class="property">transition</div>
+                    <div class="description">Smooth property changes on hover/focus</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Form Cursor Animation</div>
+                <div class="item">
+                    <div class="property">caret-color</div>
+                    <div class="description">Colors the text input cursor</div>
+                </div>
+                <div class="item">
+                    <div class="property">blink-caret animation</div>
+                    <div class="description">Makes cursor blink smoothly when typing</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title"><span class="icon">⚡</span> JavaScript Functionality</div>
+            
+            <div class="category">
+                <div class="category-title">Custom Cursor</div>
+                <div class="item">
+                    <div class="property">mousemove event</div>
+                    <div class="description">Tracks mouse position</div>
+                </div>
+                <div class="item">
+                    <div class="property">clientX / clientY</div>
+                    <div class="description">Gets cursor coordinates and updates position</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Typewriter Effect</div>
+                <div class="item">
+                    <div class="property">substring()</div>
+                    <div class="description">Extracts portions of text for typing effect</div>
+                </div>
+                <div class="item">
+                    <div class="property">setTimeout()</div>
+                    <div class="description">Controls typing and deleting speed</div>
+                </div>
+                <div class="item">
+                    <div class="property">isDeleting toggle</div>
+                    <div class="description">Switches between typing and deleting modes</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Particle Animation</div>
+                <div class="item">
+                    <div class="property">createElement('div')</div>
+                    <div class="description">Creates 50 particle elements dynamically</div>
+                </div>
+                <div class="item">
+                    <div class="property">Math.random()</div>
+                    <div class="description">Randomizes particle positions</div>
+                </div>
+                <div class="item">
+                    <div class="property">animationDelay</div>
+                    <div class="description">Staggers particle animations</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Smooth Scroll</div>
+                <div class="item">
+                    <div class="property">querySelectorAll('a[href^="#"]')</div>
+                    <div class="description">Selects all anchor links</div>
+                </div>
+                <div class="item">
+                    <div class="property">scrollIntoView({ behavior: 'smooth' })</div>
+                    <div class="description">Smooth scrolling to sections</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Intersection Observer</div>
+                <div class="item">
+                    <div class="property">IntersectionObserver</div>
+                    <div class="description">Detects when sections enter viewport</div>
+                </div>
+                <div class="item">
+                    <div class="property">threshold: 0.3</div>
+                    <div class="description">Triggers animation at 30% visibility</div>
+                </div>
+                <div class="item">
+                    <div class="property">rootMargin</div>
+                    <div class="description">Adjusts trigger point offset</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Stats Counter</div>
+                <div class="item">
+                    <div class="property">setInterval()</div>
+                    <div class="description">Increments numbers repeatedly</div>
+                </div>
+                <div class="item">
+                    <div class="property">clearInterval()</div>
+                    <div class="description">Stops counter when target reached</div>
+                </div>
+                <div class="item">
+                    <div class="property">Math.floor()</div>
+                    <div class="description">Rounds to whole numbers</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Skill Progress Bars</div>
+                <div class="item">
+                    <div class="property">getAttribute('data-progress')</div>
+                    <div class="description">Reads progress percentage from HTML</div>
+                </div>
+                <div class="item">
+                    <div class="property">style.width</div>
+                    <div class="description">Animates bar width to show skill level</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <div class="category-title">Event Listeners</div>
+                <ul>
+                    <li>Form submission with preventDefault()</li>
+                    <li>Hover effects on skill cards</li>
+                    <li>CTA button smooth scrolling</li>
+                    <li>Input field typing animations</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
