@@ -46,9 +46,8 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-image reveal">
-                    <div class="image-container">
-                        <!-- Update src once real image is available -->
-                        <div class="profile-placeholder">RA</div>
+                    <div class="image-container" id="profileContainer">
+                        <img src="profile.JPG" alt="Roshan Anand" id="profileImg">
                     </div>
                 </div>
                 <div class="about-text reveal">
@@ -141,6 +140,12 @@
             </div>
         </div>
     </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img src="profile.JPG" alt="Roshan Anand">
+    </div>
 
     <script src="script.js"></script>
 </body>
